@@ -1,0 +1,32 @@
+* {
+  border: 0px;
+}
+#pp{
+    color: yellow;
+}
+p {
+  font-size: 20pt;
+  padding: 10px;
+  margin: 10px;
+  display: inline-block;
+  width: 200px;
+  border: 1px solid;
+  height: 300px;
+  overflow: auto;
+  color: black ;
+}
+p.center {
+  text-align: center;
+  background-color: bisque;
+  overflow: hidden;
+  color: forestgreen;
+}
+p.new {
+  color: rgb(12, 98, 169);
+}
+p .span h1 {
+  background-color: darkgoldenrod;
+  color: aliceblue;
+  padding: 20px;
+}
+

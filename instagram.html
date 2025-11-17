@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram</title>
+    <style>
+      p {
+        margin: 0;
+        font-size: 8pt;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+      #story {
+        height: 90px;
+        width: 100%;
+        overflow-y: hidden;
+        white-space: nowrap;
+        overflow-x: scroll;
+      }
+      #story div {
+        width: 62px;
+        display: inline-block;
+        overflow: hidden;
+        margin-right: 10px;
+      }
+      .noread img {
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        border: 3px solid #ccc;
+        border: double 1px transparent;
+        background-image: linear-gradient(white, white),
+          linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+        background-origin: border-box;
+        background-clip: content-box, border-box;
+        padding: 2px;
+      }
+      .read img {
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        border: 3px solid #ccc;
+
+        background-clip: content-box, border-box;
+        padding: 2px;
+      }
+      #instagram {
+        width: 400px;
+        margin: 0 auto;
+      }
+      .post {
+        margin-bottom: 20px;
+      }
+      .head-post {
+        display: flex;
+        align-items: center;
+      }
+      .head-post img {
+        width: 40px;
+        border-radius: 50%;
+      }
+      .content-post img {
+        width: 100%;
+      }
+      .like-post {
+        display: flex;
+      }
+      .people-like-class {
+        display: flex;
+      }
+      .image-like{
+        display: flex;
+
+      }
+      .image-like img{
+        width: 20px;
+        border-radius: 50%;
+        margin-left: -5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="instagram">
+      <div id="header">
+        <img src="logo.jpg" alt="" />
+      </div>
+      <div id="story">
+        <div class="noread">
+          <img src="images/m1.webp" alt="" />
+          <p>Rasool naderi</p>
+        </div>
+        <div class="noread">
+          <img src="images/m1.webp" alt="" />
+          <p>Rasool naderi</p>
+        </div>
+        <div class="read">
+          <img src="images/m1.webp" alt="" />
+          <p>Rasool naderi</p>
+        </div>
+        <div class="noread">
+          <img src="images/m1.webp" alt="" />
+          <p>Rasool naderi</p>
+        </div>
+        <div class="read">
+          <img src="images/m1.webp" alt="" />
+          <p>Rasool naderi</p>
+        </div>
+        <div class="read">
+          <img src="images/m1.webp" alt="" />
+          <p>Rasool naderi</p>
+        </div>
+        <div class="read">
+          <img src="images/m1.webp" alt="" />
+          <p>Rasool naderi</p>
+        </div>
+        <div class="read">
+          <img src="images/m1.webp" alt="" />
+          <p>Rasool naderi</p>
+        </div>
+      </div>
+      <div id="posts">
+        <div class="post">
+          <div class="head-post">
+            <img src="workplace.jpg" alt="" />
+            <p>Best Laptop</p>
+            <p>...</p>
+          </div>
+          <div class="content-post">
+            <img src="03_Candid-1.jpg" alt="" />
+          </div>
+          <div class="like-post">
+            <p>❤️</p>
+            <p>200</p>
+            <p>💬</p>
+            <p>300</p>
+            <p>↗️</p>
+            <p>120</p>
+            <p>✔️</p>
+          </div>
+          <div class="people-like-class">
+            <div class="image-like">
+              <img src="images/images/04-factor-forosh-new.jpg" alt="" />
+              <img src="workplace.jpg" alt="" />
+              <img src="workplace.jpg" alt="" />
+            </div>
+            <div>
+                <p>siamk #swsddfsd</p>
+            </div>
+          </div>
+          <div class="caption-post">
+            <p>Rasool_Ahmadi</p>
+            <p> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Inventore, voluptate deleniti? Nostrum quisquam, voluptatem ex numquam consectetur quasi molestiae omnis a cum ea impedit! Magnam atque ipsa eligendi suscipit iure.</p>
+          </div>
+        </div>
+        <div class="post">
+          <div class="head-post">
+            <img src="workplace.jpg" alt="" />
+            <p>Best Laptop</p>
+            <p>...</p>
+          </div>
+          <div class="content-post">
+            <img src="04-factor-forosh-new.jpg" alt="" />
+          </div>
+          <div class="like-post">
+            <p>❤️</p>
+            <p>200</p>
+            <p>💬</p>
+            <p>300</p>
+            <p>↗️</p>
+            <p>120</p>
+            <p>✔️</p>
+          </div>
+          <div class="people-like-class">
+            <div class="image-like">
+              <img src="workplace.jpg" alt="" />
+              <img src="workplace.jpg" alt="" />
+              <img src="workplace.jpg" alt="" />
+            </div>
+            <div></div>
+          </div>
+          <div class="caption-post">
+            <p></p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+      <div id="footer"></div>
+    </div>
+  </body>
+</html>

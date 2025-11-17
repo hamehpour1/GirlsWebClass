@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فروشگاه محصولات</title>
+     <!-- ...existing code... -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+       * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+            font-family: "Vazirmatn", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+      .products-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+        justify-content: center;
+      }
+
+      .product {
+        width: 235px;
+        height: 470px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        overflow: hidden;
+        position: relative;
+        padding: 10px;
+      }
+
+      .product img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .product-title {
+        font-size: 14px;
+        margin: 10px 0;
+        line-height: 1.5;
+        height: 63px;
+        overflow: hidden;
+      }
+
+      .price-section {
+        margin: 15px 0;
+      }
+
+      .discount {
+        color: #ff4444;
+        background-color: #ffeeee;
+        padding: 2px 5px;
+        border-radius: 4px;
+        margin-left: 5px;
+      }
+
+      .old-price {
+        text-decoration: line-through;
+        color: #999;
+      }
+
+      .current-price {
+        font-size: 18px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .product-info {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+        font-size: 12px;
+        color: #666;
+      }
+
+      .sale-badge {
+        position: absolute;
+        top: 10px;
+        right: 0;
+        background-color: #4f8ef3;
+        color: #fff;
+        padding: 5px 15px;
+        border-radius: 5px 0 0 15px;
+        font-size: 12px;
+      }
+
+      .currency {
+        font-size: 12px;
+        color: #666;
+        margin-right: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="products-container">
+      <!-- محصول نمونه - این بخش را برای هر محصول تکرار کنید -->
+      <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+       <div class="product">
+        <span class="sale-badge">حراج</span>
+        <img src="./389296.jpg" alt="کیف کراس بادی" />
+        <h2 class="product-title">
+          کیف کراس بادی ضد آب بنج Bange BG-7719 Men's Sling Bag
+        </h2>
+        <div class="price-section">
+          <span class="discount">31%</span>
+          <span class="old-price">3,300,000</span>
+        </div>
+        <div class="price-section">
+          <span class="current-price">2,280,000</span>
+          <span class="currency">تومان</span>
+        </div>
+        <div class="product-info">
+          <span>✈️ ارسال رایگان</span>
+          <span>💳 خرید قسطی</span>
+          <span>📦 موجودی: 3 عدد</span>
+        </div>
+      </div>
+      <!-- پایان محصول نمونه -->
+    </div>
+  </body>
+</html>

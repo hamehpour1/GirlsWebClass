@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آموزش جدول در html</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid #000;
+        border-collapse: collapse;
+      }
+      body {
+        direction: rtl;
+      }
+    </style>
+  </head>
+  <body>
+    <table width="100%">
+      <tr>
+        <th colspan="9" rowspan="2">فاکتور فروش رسمی</th>
+        <th colspan="2">َشماره فاکتور : 0196</th>
+      </tr>
+      <tr>
+        <th colspan="2">تاریخ: 1404/04/04</th>
+      </tr>
+      <tr>
+        <th colspan="11">مشخصات فروشنده</th>
+      </tr>
+      <tr>
+        <th colspan="3" rowspan="2">نام شخص حقیقی یا حقوقی</th>
+        <th colspan="2" rowspan="2"></th>
+        <th rowspan="2">تلفن</th>
+        <th colspan="2" rowspan="2"></th>
+        <th>کد اقتصادی</th>
+        <th colspan="2"></th>
+      </tr>
+      <tr>
+        <th>شماره ثبت / کد ملی</th>
+        <th colspan="3"></th>
+      </tr>
+      <tr>
+        <th colspan="11">مشخصات خریدار</th>
+      </tr>
+      <tr>
+        <th colspan="3" rowspan="2">نام شخص حقیقی یا حقوقی</th>
+        <th colspan="2" rowspan="2"></th>
+        <th rowspan="2">تلفن</th>
+        <th colspan="2" rowspan="2"></th>
+        <th>کد اقتصادی</th>
+        <th colspan="2"></th>
+      </tr>
+      <tr>
+        <th>شماره ثبت / کد ملی</th>
+        <th colspan="3"></th>
+      </tr>
+      <tr>
+        <th colspan="11">مشخصات کالا و خدمات</th>
+      </tr>
+      <tr>
+        <th rowspan="2">ردیف</th>
+        <th rowspan="2">کد کالا</th>
+        <th rowspan="2">شرح کالا یا خدمات</th>
+        <th rowspan="2">تعداد</th>
+        <th rowspan="2">واحد انداره گیری</th>
+        <th>مبلغ واحد</th>
+        <th>مبلغ کل</th>
+        <th>مبلغ تخفیف</th>
+        <th>مبلغ کل پس از تخفیف</th>
+        <th>جمع مالیات و عوارض</th>
+        <th>جمع مبلغ کل</th>
+      </tr>
+      <tr>
+        <th>ریال</th>
+        <th>ریال</th>
+        <th>ریال</th>
+        <th>ریال</th>
+        <th>ریال</th>
+        <th>جمع مالیات و عوارض</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>1020</td>
+        <td>مایع ظرفشویی 120 گرمی</td>
+        <td>10</td>
+        <td>عدد</td>
+        <td>20,000</td>
+        <td>200,000</td>
+        <td>0</td>
+        <td>200,000</td>
+        <td>20,000</td>
+        <td>220,000</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>1020</td>
+        <td>مایع ظرفشویی 120 گرمی</td>
+        <td>10</td>
+        <td>عدد</td>
+        <td>20,000</td>
+        <td>200,000</td>
+        <td>0</td>
+        <td>200,000</td>
+        <td>20,000</td>
+        <td>220,000</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>1020</td>
+        <td>مایع ظرفشویی 120 گرمی</td>
+        <td>10</td>
+        <td>عدد</td>
+        <td>20,000</td>
+        <td>200,000</td>
+        <td>0</td>
+        <td>200,000</td>
+        <td>20,000</td>
+        <td>220,000</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>1020</td>
+        <td>مایع ظرفشویی 120 گرمی</td>
+        <td>10</td>
+        <td>عدد</td>
+        <td>20,000</td>
+        <td>200,000</td>
+        <td>0</td>
+        <td>200,000</td>
+        <td>20,000</td>
+        <td>220,000</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>1020</td>
+        <td>مایع ظرفشویی 120 گرمی</td>
+        <td>10</td>
+        <td>عدد</td>
+        <td>20,000</td>
+        <td>200,000</td>
+        <td>0</td>
+        <td>200,000</td>
+        <td>20,000</td>
+        <td>220,000</td>
+      </tr>
+      <tr>
+        <td colspan="6">جمع هر ستون</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+      </tr>
+      <tr>
+        <td colspan="2">َشرایط و نحوه فروش</td>
+        <td>
+          نقدی ⬜️
+          <span
+            style="width: 10px; height: 10px; border: 1px solid #000;"
+          ></span>
+        </td>
+        <td colspan="2">غیر نقدی ⬜️</td>
+        <td colspan="6">جمع کل به حروف</td>
+      </tr>
+      <tr>
+        <td colspan="4" rowspan="2">مهر و امضای فروشنده</td>
+        <td colspan="4" rowspan="2">مهر و امضای حریدار</td>
+        <td colspan="2">جمع کل به ریال</td>
+        <td style="border-right: hidden;">
+          3,450,000 <span style="margin-right: 1cm;">ریال</span>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3">ُایر توضیحات</td>
+      </tr>
+    </table>
+  </body>
+</html>
