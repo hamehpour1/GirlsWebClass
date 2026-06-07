@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h1>JavaScript Strings</h1>
+    <h2>The indexOf() Method</h2>
+
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Modi nesciunt, perspiciatis, culpa distinctio corporis
+        quasi ab recusandae unde ipsam quaerat dolorem, et ad. Quod, excepturi non. Aspernatur excepturi voluptatum
+        dignissimos</p>
+    <p>The position of the first occurrence of "locate" is:</p>
+    <p id="demo"></p>
+    <input type="text" id="txt" />
+    <button onclick="next()"> Next </button>
+    <script>
+        let text = `Lorem ipsum dolor sit, 
+        amet consectetur adipisicing elit. 
+        Modi nesciunt, perspiciatis, 
+        culpa distinctio corporis quasi ab recusandae
+         unde ipsam quaerat dolorem, et ad. Quod, excepturi non. 
+         Aspernatur excepturi voluptatum dignissimos! dolor`;
+        let x = 0;
+
+
+        function next() {
+            let search = document.getElementById("txt").value;
+            let index = text.indexOf(search, x);
+            x = index + search.length;
+
+            if (index != -1)
+                alert("Found it! the index is :  " + index);
+            else
+                alert("Not Found 404");
+
+            document.getElementById("demo").innerHTML = index;
+        }
+    </script>
+
+</body>
+
+</html>

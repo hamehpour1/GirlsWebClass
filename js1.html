@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function addNumbers() {
+            let res = document.getElementById("result");
+            let num1 = parseFloat(document.getElementById("num1").value);
+            let num2 = parseFloat(document.getElementById("num2").value);
+            let sum = num1 + num2;
+            window.alert(sum);
+            console.log(sum);
+            res.innerText = "Sum: " + sum;
+            res.style.textAlign = "center";
+            res.style.backgroundColor = "#f5d2c0";
+            // document.write("The sum is: " + sum);
+        }
+        function minusNumbers() {
+            let res = document.getElementById("result");
+            let num1 = parseFloat(document.getElementById("num1").value);
+            let num2 = parseFloat(document.getElementById("num2").value);
+            let difference = num1 - num2;
+            res.innerText = "Difference: " + difference;
+            res.style.textAlign = "center";
+            res.style.backgroundColor = "#c0e4f5";
+        }
+        function multiplyNumbers() {
+            let res = document.getElementById("result");
+            let num1 = parseFloat(document.getElementById("num1").value);
+            let num2 = parseFloat(document.getElementById("num2").value);
+            let product = num1 * num2;
+            res.innerText = "Product: " + product;
+            res.style.textAlign = "center";
+            res.style.backgroundColor = "#d1f5c0";
+        }
+        function print(a) {
+            document.getElementById("num1").value += a;
+        }
+        function prn() {
+            window.print();
+            }
+    </script>
+</head>
+
+<body>
+    <input type="text" id="num1" placeholder="Num 1">
+    <input type="text" id="num2" placeholder="Num 2">
+    <button id="btn7" onclick="print('7')">7</button>
+    <button id="btn8" onclick="print('8')">8</button>
+    <button id="btn7" onclick="print('6')">6</button>
+    <button id="btn8" onclick="print('5')">5</button>
+    <button id="btn7" onclick="print('4')">4</button>
+    <button id="btn8" onclick="print('3')">3</button>
+    <button id="btn7" onclick="print('2')">2</button>
+    <button id="btn8" onclick="print('1')">1</button>
+    <button id="btn" onclick="addNumbers()">Add</button>
+    <button id="btn" onclick="minusNumbers()">Minus</button>
+    <button id="btn" onclick="multiplyNumbers()">Multiple</button>
+    <button onclick="prn()">
+        Print
+    </button>
+    <p style="background-color: aquamarine;border: 1px solid;height: 50px;" id="result"></p>
+
+</body>
+
+</html>

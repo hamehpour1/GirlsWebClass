@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculator</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, rgba(255, 219, 227, 1), rgba(192, 219, 255, 1));
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+        }
+
+        .calculator {
+            width: 330px;
+            padding: 20px;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.45);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+            backdrop-filter: blur(10px);
+            display: grid;
+            grid-template-rows: 120px auto;
+            gap: 15px;
+        }
+
+        .display {
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 20px;
+            text-align: right;
+            padding: 25px;
+            font-size: 45px;
+            color: #444;
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        button {
+            padding: 18px 0;
+            font-size: 22px;
+            border-radius: 18px;
+            border: none;
+            cursor: pointer;
+            transition: 0.2s;
+            font-weight: 500;
+            color: #333;
+            background: rgba(255, 255, 255, 0.65);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+        }
+
+        button:active {
+            transform: scale(0.97);
+        }
+
+        .op {
+            background: rgba(255, 194, 209, 0.85);
+        }
+
+        .func {
+            background: rgba(195, 230, 255, 0.85);
+        }
+
+        .equal {
+            background: rgba(255, 230, 154, 0.85);
+        }
+
+        .zero {
+            grid-column: span 2;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <div id="display" class="display"></div>
+
+        <div class="buttons">
+            <button class="func" onclick="reset()">C</button>
+            <button class="func" onclick="saveOperation('n')">+/-</button>
+            <button class="func" onclick="saveOperation('%')">%</button>
+            <button class="op" onclick="saveOperation('/')">÷</button>
+
+            <button class="number" onclick="addNumber('7')">7</button>
+            <button class="number" onclick="addNumber('8')">8</button>
+            <button class="number" onclick="addNumber('9')">9</button>
+            <button class="op" onclick="saveOperation('*')">×</button>
+
+            <button id="number3" onclick="addNumber('4')">4</button>
+            <button id="number2" onclick="addNumber('5')">5</button>
+            <button id="number1" onclick="addNumber('6')">6</button>
+            <button id="op1" onclick="saveOperation('-')">-</button>
+
+            <button id="number4" onclick="addNumber('1')">1</button>
+            <button id="number5" onclick="addNumber('2')">2</button>
+            <button id="number6" onclick="addNumber('3')">3</button>
+            <button id="op" onclick="saveOperation('+')">+</button>
+
+            <button id="number zero" onclick="addNumber('0')">0</button>
+            <button class="number" onclick="addNumber('.')">.</button>
+            <button class="equal" onclick="result()">=</button>
+        </div>
+    </div>
+
+    <script>
+        let display = document.getElementById("display");
+
+        let savedNumber = "";
+        let savedOperator = "";
+        function reset() {
+            console.log("salsam");
+            display.innerText = "";
+        }
+        function addNumber(num) {
+
+            display.innerText = display.innerText + num;
+        }
+
+        function saveOperation(op) {
+            savedNumber = parseFloat(display.innerText);
+            savedOperator = op;
+            display.innerText = "";
+            console.log(savedOperator, savedNumber);
+
+        }
+        function result() {
+            let num2 = parseFloat(display.innerText);
+            if (savedOperator == '*')
+                display.innerText = savedNumber * num2;
+            if (savedOperator == '+')
+                display.innerText = savedNumber + num2;
+            if (savedOperator == '/')
+                display.innerText = savedNumber / num2;
+            if (savedOperator == '-')
+                display.innerText = savedNumber - num2;
+        }
+
+    </script>
+
+
+</body>
+
+</html>

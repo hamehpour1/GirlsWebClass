@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <label for="">name</label>
+    <input id="name" type="text" required />
+    <label for="">age</label>
+    <input id="age" type="text" required />
+    <button onclick="dd()">Submit</button>
+    <input type="text" name="" id="model" />
+    <h1 id="res"></h1>
+    <script>
+      function sayHello(name="John",x=0,y=1){
+        return `Hello ${name}`;
+      }
+
+
+
+
+
+
+      function dd() {
+       
+        let name = document.getElementById("name").value;
+        let age = Number(document.getElementById("age").value);
+        console.log(age);
+
+        if (isNaN(age)) {
+          console.log("3", age);
+          document.getElementById("res").innerHTML =
+            "Enter a Number in Age box";
+        } else {
+          if (age >= 18) {
+            console.log("1", age);
+            document.getElementById("res").innerHTML = "Hi 18 over years!";
+          } else {
+            console.log("2", age);
+            document.getElementById("res").innerHTML = "Aceess Dienided!!!!!";
+          }
+        }
+
+let str= sayHello("Rasool",44,875433.3);
+
+        let model=document.getElementById("model").value;
+        if(model==13){
+          //fgdgdfgdfgdf
+        }
+        elseif(model==14){
+
+        }elseif(model==15)
+        {
+
+        }
+
+        switch(model){
+          case 13:
+            //fgdgdfgdfgdfdf/
+           //fsdfsdfsdfsd
+           break;
+           case 14:
+
+
+           break;
+           case 16:
+            case 166:
+              case 1666:
+                //gfhfgh/
+                //dfgdfgdfg/
+                ///dfgdfgdfgd
+                break;
+        }
+        //dsfgdsfgdfgf
+
+        model==13 ? document.getElementById("res").innerHTML=" 55,000,000" : document.getElementById("res").innerHTML=" hich Model dige nadarim";
+      }
+    </script>
+  </body>
+</html>
